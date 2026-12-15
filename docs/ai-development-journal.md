@@ -52,3 +52,12 @@ For each substantial AI-assisted change, record:
 - **Limitations and follow-up:** Students must create and explain their own ORM
   entities, relationships, constraints, validation schemas, and persistence
   behavior. The starter does not yet provide schema migrations.
+
+## 2026-12-14 — Application version endpoint
+
+- The goal was to expose application version 1 over HTTP.
+- Codex added `GET /version` with a Pydantic response schema and documented the
+  endpoint in the README. The route reads the version from the FastAPI app
+  configuration, so the endpoint and OpenAPI metadata share one value.
+- Tests verify the response body and its agreement with the OpenAPI version.
+  All six tests passed in the local virtual environment.

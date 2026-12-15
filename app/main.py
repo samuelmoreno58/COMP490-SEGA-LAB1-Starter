@@ -2,8 +2,11 @@
 
 from fastapi import FastAPI
 
+from app.api.version import router as version_router
 
-app = FastAPI(title="COMP 490 Software Engineering Project")
+
+app = FastAPI(title="COMP 490 Software Engineering Project", version="1")
+app.include_router(version_router)
 
 
 @app.get("/")
