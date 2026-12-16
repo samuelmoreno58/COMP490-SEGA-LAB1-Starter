@@ -28,6 +28,9 @@ Open `http://127.0.0.1:8000/` for the starter welcome response. Interactive
 API documentation is available at `http://127.0.0.1:8000/docs`, and the health
 check is available at `http://127.0.0.1:8000/health`.
 
+`GET /version` returns the application version as `{"version": "1"}`. The
+interactive API documentation displays the same version.
+
 The `app` package contains the application code, `tests` contains automated
 tests, and `docs` contains the evolving project documentation. Students should
 update the documentation as the design and implementation develop. Start with
